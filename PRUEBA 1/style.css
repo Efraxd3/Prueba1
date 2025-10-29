@@ -1,0 +1,22 @@
+body{
+margin: 40px;
+
+}
+
+.Image{
+    width: 20px;
+    
+}
+.Preparacion{
+    padding: 3%;
+    background-color: rgb(247, 219, 241);
+    border-radius: 3%;
+    
+    
+}
+h2 {
+    color: rgb(186, 108, 62);
+}
+h3{
+    color: rgb(223, 36, 129);
+}
